@@ -203,7 +203,6 @@ const handleAwardsUpdate = (awardEntries, nominieEntries) => {
       name,
       logo,
       link,
-      description: fields.description,
     });
   });
 
@@ -220,7 +219,6 @@ const handleAwardsUpdate = (awardEntries, nominieEntries) => {
       winners: rawNominies.map((n) => ({
         year: n.year,
         name: n.name,
-        description: n.description[CONFLUENT_LOCALE_PT],
         logo: n.logo,
         link: n.link,
       })),
@@ -232,7 +230,6 @@ const handleAwardsUpdate = (awardEntries, nominieEntries) => {
       winners: rawNominies.map((n) => ({
         year: n.year,
         name: n.name,
-        description: n.description[CONFLUENT_LOCALE_EN],
         logo: n.logo,
         link: n.link,
       })),

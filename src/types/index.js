@@ -107,7 +107,6 @@ export const postsType = arrayOf(postType).isRequired;
 export const winnerType = {
   year: string.isRequired,
   name: string.isRequired,
-  description: string.isRequired,
   logo: imageType.isRequired,
   link: string,
 };

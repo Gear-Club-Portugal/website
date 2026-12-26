@@ -38,7 +38,6 @@ function AwardCategory(props) {
                 key={`${winner.year}-${winner.name}`}
                 year={winner.year}
                 name={winner.name}
-                description={winner.description}
                 logo={winner.logo}
                 link={winner.link}
               />
